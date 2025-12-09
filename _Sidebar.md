@@ -13,6 +13,7 @@
 - [[Conversations]]
 - [[Journaling System]]
 - [[Research System]]
+- [[Authenticity Scoring]]
 
 ### Development
 - [[Adding Tools]]
