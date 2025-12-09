@@ -10,20 +10,15 @@
 
 ### Features
 - [[Solo Reflection Mode]]
-- Conversations (TODO)
-- Journaling (TODO)
-- Research System (TODO)
+- [[Conversations]]
+- [[Journaling System]]
+- [[Research System]]
 
 ### Development
 - [[Adding Tools]]
-- Adding Endpoints (TODO)
-- WebSocket Protocol (TODO)
-- Testing (TODO)
-
-### Reference
-- API Endpoints (TODO)
-- Configuration (TODO)
-- Data Storage (TODO)
+- [[WebSocket Protocol]]
+- [[API Endpoints]]
+- [[Configuration]]
 
 ---
 
