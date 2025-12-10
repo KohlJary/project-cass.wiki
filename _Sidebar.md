@@ -17,6 +17,7 @@
 
 ### Development
 - [[Adding Tools]]
+- [[Refactor Scout]]
 - [[WebSocket Protocol]]
 - [[API Endpoints]]
 - [[Configuration]]
