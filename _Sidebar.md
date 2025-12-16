@@ -14,6 +14,7 @@
 - [[Journaling System]]
 - [[Research System]]
 - [[Authenticity Scoring]]
+- [[GeoCass Integration]]
 
 ### Development
 - [[Adding Tools]]
